@@ -78,16 +78,11 @@ export default function HomePage() {
       <LandingHeader />
       <main className="flex flex-col gap-12 pb-14 pt-4">
         <section
-          className={`${section} grid grid-cols-1 items-center gap-8 lg:grid-cols-[1fr_1.2fr]`}
+          className={`${section} grid grid-cols-1 items-center gap-8 lg:grid-cols-2`}
         >
           <div>
-            <h1 className="text-5xl font-bold tracking-tight">
-              Fresh produce,
-              <br />
-              straight from the{" "}
-              <span className="inline-block border-b-4 border-primary text-green-ink">
-                farmer
-              </span>
+            <h1 className="text-balance text-4xl font-bold tracking-tight xl:text-[2.75rem] xl:leading-tight">
+              Fresh produce, straight from the farmer
             </h1>
             <p className="mt-5 max-w-110 text-lg text-muted-foreground">
               Buy fresh fruits, vegetables, rice, eggs and honey directly from
