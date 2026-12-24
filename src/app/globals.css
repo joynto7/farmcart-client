@@ -1,0 +1,204 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), var(--font-bangla), sans-serif;
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-sm text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.015em;
+  }
+}
+/* FarmCart palette, from the approved designs */
+@theme inline {
+  --radius-2xl: 14px;
+  --radius-3xl: 20px;
+  /* The whole site uses these six text sizes, and no others. */
+  --text-xs: 13px; /* notes, badges */
+  --text-sm: 15px; /* normal text, buttons, fields */
+  --text-lg: 18px; /* titles of cards */
+  --text-2xl: 24px; /* numbers, titles of sections */
+  --text-3xl: 32px; /* the title of a page */
+  --text-5xl: clamp(36px, 4.4vw, 56px); /* home, login and sign up */
+  --text-xs--line-height: 1.45;
+  --text-sm--line-height: 1.5;
+  --text-lg--line-height: 1.35;
+  --text-2xl--line-height: 1.25;
+  --text-3xl--line-height: 1.2;
+  --text-5xl--line-height: 1.08;
+  --color-forest: #12351f;
+  --color-primary-hover: var(--primary-hover);
+  --color-mint: var(--mint);
+  --color-sand: var(--sand);
+  --color-wheat: var(--wheat);
+  --color-sky-tint: var(--sky-tint);
+  --color-lilac: var(--lilac);
+  --color-blush: var(--blush);
+  --color-sage: var(--sage);
+  --color-mist: var(--mist);
+  --color-line: var(--line);
+  --color-danger: var(--danger);
+  --color-warn: var(--warn);
+  --color-green-ink: var(--green-ink);
+  --color-blue-ink: var(--blue-ink);
+  --color-violet-ink: var(--violet-ink);
+  --color-amber-ink: var(--amber-ink);
+  --color-red-ink: var(--red-ink);
+  --color-marigold: #f2b23a;
+  --color-surface: var(--surface);
+}
+
+:root {
+  color-scheme: light;
+  --background: oklch(1 0 0);
+  --card: oklch(1 0 0);
+  --popover: oklch(1 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --primary-hover: #12351f;
+  --surface: #f3f7f3;
+  --mint: #e3f1e4;
+  --sand: #fdefd2;
+  --wheat: #f4eedc;
+  --sky-tint: #e6eff6;
+  --lilac: #ece8f7;
+  --blush: #fbe6dc;
+  --sage: #eef3ee;
+  --mist: #f1f3f1;
+  --line: #d5dcd6;
+  --danger: #a3301c;
+  --warn: #8a5200;
+  --green-ink: #14522b;
+  --blue-ink: #1b4f7a;
+  --violet-ink: #4b3591;
+  --amber-ink: #7a4a00;
+  --red-ink: #8a2a12;
+  --foreground: #17211a;
+  --card-foreground: #17211a;
+  --popover-foreground: #17211a;
+  --primary: #1f6b3a;
+  --primary-foreground: #ffffff;
+  --muted: #f3f7f3;
+  --muted-foreground: #4b5a50;
+  --border: #e2e8e3;
+  --input: #b9c6bc;
+  --ring: #1f6b3a;
+}
+
+/* Two range inputs on top of each other make the price slider. */
+.price-range input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  appearance: none;
+  background: none;
+  pointer-events: none;
+}
+.price-range input::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--primary);
+  cursor: pointer;
+  pointer-events: auto;
+}
+.price-range input::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--primary);
+  cursor: pointer;
+  pointer-events: auto;
+}
