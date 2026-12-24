@@ -5,8 +5,8 @@ Built with Next.js. The API is a separate project: `farmcart-server`.
 
 ## Live links
 
-- Website: _add after deployment_
-- API: _add after deployment_
+- Website: https://farmcart-client.vercel.app
+- API: https://farmcart-server.onrender.com (sleeps when idle, so the first answer can take up to a minute)
 - Server repository: https://github.com/joynto7/farmcart-server
 
 ## What people can do
@@ -20,7 +20,7 @@ Built with Next.js. The API is a separate project: `farmcart-server`.
 
 Test logins: `customer@farmcart.test`, `farmer@farmcart.test`, `farmer2@farmcart.test`, `admin@farmcart.test`.
 On your own computer the password is the `SEED_PASSWORD` you choose in the server's `.env`.
-Password on the live site: _add the demo password_
+Password on the live site: sent with the submission.
 
 ## Run it on your computer
 
